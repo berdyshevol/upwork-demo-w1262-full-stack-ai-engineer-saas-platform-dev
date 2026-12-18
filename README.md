@@ -1,5 +1,10 @@
 # PropDesk AI — Real-Estate Listings + Contacts CRM with an AI Agent
 
+## Live demo
+
+https://upwork-demo-w1262-full-stack-ai-eng.vercel.app
+
+
 A small PropTech SaaS slice built with Next.js (App Router), TypeScript (strict), Tailwind and the Vercel AI SDK.
 
 ## What it demonstrates
